@@ -48,7 +48,9 @@
   <img src="https://img.shields.io/badge/Instagram-Reels%20%26%20Post-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" />
   <img src="https://img.shields.io/badge/Threads-Text%20Channel-000000?style=flat-square&logo=threads&logoColor=white" alt="Threads" />
   <img src="https://img.shields.io/badge/LINE%40-Official%20Account-00C300?style=flat-square&logo=line&logoColor=white" alt="LINE@" />
-  <img src="https://img.shields.io/badge/Linktree-Hub-43E660?style=flat-square&logo=linktree&logoColor=black" alt="Linktree" />
+  <a href="https://alex15ander.github.io/ecard/">
+    <img src="https://img.shields.io/badge/%E9%9B%BB%E5%AD%90%E5%90%8D%E7%89%87-Hub-0F2042?style=flat-square" alt="電子名片" />
+  </a>
   <img src="https://img.shields.io/badge/GitHub-Version%20Control-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
 </p>
 
@@ -131,8 +133,8 @@
 4. 經驗收後交給翔哥確認，由翔哥手動發布。
 
 #### 9-2. 每週社群健檢〔已確認〕
-- 每週日 17:00（台北時間），涵蓋 FB、IG、Threads、Linktree。
-- 內容：整週重點摘要（表現最佳／最差貼文、指標變化）＋「漏水改善」清單（曝光、留存、互動、Linktree 點擊），並提出下週改善做法。
+- 每週日 17:00（台北時間），涵蓋 FB、IG、Threads、電子名片。
+- 內容：整週重點摘要（表現最佳／最差貼文、指標變化）＋「漏水改善」清單（曝光、留存、互動、電子名片點擊），並提出下週改善做法。
 - 數據由翔哥提供 Meta Business Suite 匯出檔或截圖；AI 不自行登入取得。
 
 #### 9-3. 客服〔已確認〕

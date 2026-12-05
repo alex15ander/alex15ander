@@ -23,6 +23,8 @@
 - 🏢 **品牌定位**：翔買鶴厝｜台中買房收租顧問（2026-11 起取代舊名「台中房市風向觀測站」）
 - 📍 **核心服務區域**：台中市（南區、西區、北區、南屯區、西屯區、北屯區、烏日區、大里區），服務範圍持續增加中
 - 🎯 **主要客群**：首購族、換屋族、投資客
+- 🧭 **一句話定位**（2026-12 起）：幫台中第一次買房、換屋，以及想用套房收租的人，在出價前算清楚投報和風險
+- 🪪 **對外主要入口**：[翔買鶴厝電子名片](https://alex15ander.github.io/ecard/)（2026-11-30 起取代 Linktree）
 - 💡 **工作理念**：高性價比、循證務實、以簡單幽默的溝通傳遞最精準的資訊
 
 ---
@@ -60,7 +62,7 @@
 
 > 本區供經我指定的 AI 參考，記錄工作背景與偏好；不會因讀取本頁而自動同步成各平台的永久記憶，也不是全域系統提示詞。使用時以我當下的要求與最新確認資訊為準。
 >
-> 更新日期：2026-11-28。標示「已確認／任務紀錄」的內容來自本人明確表達或實際操作；「待確認觀察」僅供討論，不視為已確立的偏好。
+> 更新日期：2026-12-05。標示「已確認／任務紀錄」的內容來自本人明確表達或實際操作；「待確認觀察」僅供討論，不視為已確立的偏好。
 
 #### 1. 基本資訊與稱呼〔已確認〕
 - **協作稱呼**：翔哥。
@@ -81,6 +83,9 @@
 - 不把「能輸入中文」視為「有繁體中文介面」，也不把動畫生成視為已具備音訊對嘴功能。
 - 網站與程式類工作可分流給 Google Antigravity（Gemini）：AI 先寫好可直接貼上的完整任務說明，由翔哥自行執行，結果再交回 AI 驗收，以節省用量。
 - AI 抓取或整理的資料，一律存成 Google Drive 裡的 Google 試算表，不另存 Excel 檔。
+- 網頁製作固定流程（2026-11-29 起）：先收斂需求 → 依官方來源寫文案 → 寫 Antigravity 任務說明 → 翔哥執行 → AI 逐字驗收 → 上架並同步電子名片入口。
+- 新流程先單次執行，穩定後整理成技能（Skill），最後才考慮排程；翔哥自己操作的工具不另開專用 AI 員工，改存技能。
+- 用量控管：把用量視為「喚醒次數 × 上下文 × 步驟 × 分派」，每項都適度縮減，並定期清理不用的技能與暫停的排程。
 
 #### 4. 安裝與教學方式〔已確認／任務紀錄〕
 - 能在授權範圍內直接完成的工作，優先協助執行，減少不必要的來回確認。
@@ -139,7 +144,12 @@
 
 #### 9-3. 客服〔已確認〕
 - 客服採 LINE 官方帳號；公開頁面不放電話號碼。
-- 客服時間：週一至週五 10:00–18:00。
+- 客服時間：週一至週五 10:00–18:00；非服務時間的 LINE 訊息，最晚於下一個服務時段回覆。
+
+#### 9-4. 電子名片與網頁設計規範〔已確認〕
+- 原本指向 Linktree 的連結與 CTA（網站、範本、圖卡、Reel 結尾）一律改指向[電子名片](https://alex15ander.github.io/ecard/)。
+- 電子名片分頁採 Apple 簡潔風（白卡片、深藍字、淺灰底），統一頁首：Logo＋翔買鶴厝、頁面標題、一句話簡介、‹ 返回上一頁；分頁只放品牌標誌，不放額外導客按鈕。
+- 每頁都以手機 375px 與電腦 1280px 兩種寬度設計驗收；支援淺色／深色模式，預設跟隨裝置，可用 ☀️／🌙 切換並記住選擇。
 
 #### 10. 製作、定稿與發布權限〔已確認〕
 - 每日新聞先由翔哥從清單選題再製作；每次製卡前確認選題與方向並取得明確同意；發布前另確認最終圖卡、文案及平台，再取得獨立同意。
@@ -160,9 +170,19 @@
 
 | 作品 | 說明 |
 | --- | --- |
-| [翔買鶴厝電子名片](https://alex15ander.github.io/ecard/) | 個人電子名片，含分頁與小應用連結。 |
+| [翔買鶴厝電子名片](https://alex15ander.github.io/ecard/) | 個人電子名片與對外主要入口，含各分頁與小工具連結。 |
+| [買房知識](https://alex15ander.github.io/ecard/buy/)／[賣房知識](https://alex15ander.github.io/ecard/sell/)／[收租知識](https://alex15ander.github.io/ecard/rent/)／[租客知識](https://alex15ander.github.io/ecard/tenant/)／[投資客收租指南](https://alex15ander.github.io/ecard/investor/) | 依客群整理的知識頁，含檢核清單；知識整理，不是評分工具。 |
+| [房市大事記](https://alex15ander.github.io/ecard/timeline/) | 1999 年至今影響全台與台中房市的大事，由新到舊。 |
 | [台中實價登錄趨勢查詢](https://alex15ander.github.io/taichung-house/) | 依內政部實價登錄彙總的台中各區成交行情，可依區域篩選。 |
+| [台中行政區速查](https://alex15ander.github.io/taichung-house/districts/) | 八個服務行政區的定位、行情、人口、交通與重大建設。 |
+| [開價合不合理](https://alex15ander.github.io/taichung-house/price-check/) | 看開價落在近一年可比成交的什麼位置；僅供參考，不是估價。 |
+| [我買得起多少](https://alex15ander.github.io/taichung-house/affordability/) | 依頭期款、月付與官方費率試算；不等於核貸。 |
+| [台中租金查詢](https://alex15ander.github.io/taichung-house/rent-lookup/)／[租金合不合理](https://alex15ander.github.io/taichung-house/rent-check/) | 依近 12 個月實價登錄租金查行情、比對月租落點，可含或排除社宅。 |
+| [套房租金投報率試算](https://alex15ander.github.io/taichung-house/rental-calculator) | 計算毛投報、淨投報、現金回報率與現金流。 |
 | [買房收租財務模型計算機](https://alex15ander.github.io/taichung-house/finance-model/) | 試算毛投報與現金投報。 |
+| [出租身分稅費試算](https://alex15ander.github.io/taichung-house/tax-calculator) | 一般房東、公益出租人、社宅包租代管三種身分稅費並排比較。 |
+| [賣掉實拿多少](https://alex15ander.github.io/taichung-house/sell-net/) | 試算賣屋後大概能拿走多少現金；實際稅費以核定為準。 |
+| [售資產生器](https://alex15ander.github.io/sale-sheet/) | 貼上物件分享連結，產生一頁式物件售資。 |
 | [台灣人口統計](https://alex15ander.github.io/taichung-house/population/) | 依內政部戶政司開放資料整理的人口統計。 |
 
 ---

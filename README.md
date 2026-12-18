@@ -173,6 +173,8 @@
 | [翔買鶴厝電子名片](https://alex15ander.github.io/ecard/) | 個人電子名片與對外主要入口，含各分頁與小工具連結。 |
 | [買房知識](https://alex15ander.github.io/ecard/buy/)／[賣房知識](https://alex15ander.github.io/ecard/sell/)／[收租知識](https://alex15ander.github.io/ecard/rent/)／[租客知識](https://alex15ander.github.io/ecard/tenant/)／[投資客收租指南](https://alex15ander.github.io/ecard/investor/) | 依客群整理的知識頁，含檢核清單；知識整理，不是評分工具。 |
 | [房市大事記](https://alex15ander.github.io/ecard/timeline/) | 1999 年至今影響全台與台中房市的大事，由新到舊。 |
+| [台中實價登錄行政區地圖](https://alex15ander.github.io/ecard/taichung-sales-map.html) | 以地圖比較台中各行政區的成交單價中位數與成交件數。 |
+| [台中預售屋解約查詢](https://alex15ander.github.io/ecard/taichung-presale-cancellations.html) | 可依區域、建物類型及房型查詢，並比較同區社區解約件數；件數不是解約率。 |
 | [台中實價登錄趨勢查詢](https://alex15ander.github.io/taichung-house/) | 依內政部實價登錄彙總的台中各區成交行情，可依區域篩選。 |
 | [台中行政區速查](https://alex15ander.github.io/taichung-house/districts/) | 八個服務行政區的定位、行情、人口、交通與重大建設。 |
 | [開價合不合理](https://alex15ander.github.io/taichung-house/price-check/) | 看開價落在近一年可比成交的什麼位置；僅供參考，不是估價。 |

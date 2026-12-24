@@ -43,6 +43,10 @@
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
 </p>
 
+#### **視覺設計與成品品質（Visual Design & QA）**
+- [UI UX Pro Max v2.15.0](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/releases/tag/v2.15.0)：開源設計技能，用於配色、字體、布局、圖表、動態效果及響應式介面；2026-12-24 已安裝並實測房產設計系統、閱讀對比與圖表查詢。
+- `xiang-visual-design`：自訂視覺設計流程，將設計建議應用於 Reels、圖片、A4 宣傳單及網頁工具，製作前規劃、交付前檢查可讀性與版面。設計輔助不等於影音生成模型或已證實成品品質提升。
+
 #### **多管道行銷與客戶觸達（Multi-Channel & Community）**
 <p align="left">
   <img src="https://img.shields.io/badge/Meta%20Suite-0668E1?style=flat-square&logo=meta&logoColor=white" alt="Meta Suite" />

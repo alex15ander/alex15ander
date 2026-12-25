@@ -47,6 +47,9 @@
 - [UI UX Pro Max v2.15.0](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/releases/tag/v2.15.0)：開源設計技能，用於配色、字體、布局、圖表、動態效果及響應式介面；2026-12-24 已安裝並實測房產設計系統、閱讀對比與圖表查詢。
 - `xiang-visual-design`：自訂視覺設計流程，將設計建議應用於 Reels、圖片、A4 宣傳單及網頁工具，製作前規劃、交付前檢查可讀性與版面。設計輔助不等於影音生成模型或已證實成品品質提升。
 
+#### **公開資料擷取與驗證（Public Data & QA）**
+- [Reverse API Engineer v0.19.0](https://github.com/kalil0321/reverse-api-engineer/releases/tag/v0.19.0)：開源公開資料擷取輔助，優先官方 API、RSS 與公開匯出；唯讀、核對來源與欄位、去重。已安裝並完成隔離預檢；實際瀏覽擷取與生成客戶端尚待驗證。
+
 #### **多管道行銷與客戶觸達（Multi-Channel & Community）**
 <p align="left">
   <img src="https://img.shields.io/badge/Meta%20Suite-0668E1?style=flat-square&logo=meta&logoColor=white" alt="Meta Suite" />

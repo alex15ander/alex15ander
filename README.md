@@ -186,6 +186,7 @@
 | [買房收租財務模型計算機](https://alex15ander.github.io/taichung-house/finance-model/) | 試算毛投報與現金投報。 |
 | [出租身分稅費試算](https://alex15ander.github.io/taichung-house/tax-calculator) | 一般房東、公益出租人、社宅包租代管三種身分稅費並排比較。 |
 | [賣掉實拿多少](https://alex15ander.github.io/taichung-house/sell-net/) | 試算賣屋後大概能拿走多少現金；實際稅費以核定為準。 |
+| [預售屋換房與違約金試算](https://alex15ander.github.io/presale-switch/) | 比較兩戶預售合約及解約成本，提供公開實價兩期均價；合法換約資格須另核實。 |
 | [售資產生器](https://alex15ander.github.io/sale-sheet/) | 貼上物件分享連結，產生一頁式物件售資。 |
 | [台灣人口統計](https://alex15ander.github.io/taichung-house/population/) | 依內政部戶政司開放資料整理的人口統計。 |
 
